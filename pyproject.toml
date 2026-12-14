@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentops-foundry"
+version = "0.1.0"
+description = "Execução local de agentes declarados em YAML"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0,<7"]
+
+[project.scripts]
+agent-foundry = "agent_foundry.cli:main"
+
+[tool.setuptools]
+packages = ["agent_foundry"]
